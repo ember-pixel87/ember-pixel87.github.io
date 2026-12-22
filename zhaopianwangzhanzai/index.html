@@ -1,0 +1,815 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>照片网站_高质量图片素材下载_摄影作品分享平台</title>
+<meta name="description" content="照片网站提供高质量免费图片素材下载与摄影作品分享，覆盖风光、人像、城市、美食等题材，支持分类检索与高清原图获取。">
+<meta name="keywords" content="照片网站,图片素材,免费图片下载,摄影作品,高清壁纸,摄影社区">
+<meta property="og:title" content="照片网站_高质量图片素材下载_摄影作品分享平台">
+<meta property="og:description" content="照片网站提供高质量免费图片素材下载与摄影作品分享，覆盖风光、人像、城市、美食等题材。">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#1f4e79">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "照片网站",
+  "url": "https://www.zhaopianwzhan.cn/",
+  "description": "照片网站提供高质量免费图片素材下载与摄影作品分享平台，覆盖风光、人像、城市、美食、建筑等题材。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.zhaopianwzhan.cn/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "照片网站",
+  "url": "https://www.zhaopianwzhan.cn/",
+  "logo": "https://www.zhaopianwzhan.cn/logo.png",
+  "sameAs": ["https://weibo.com/zhaopianwzhan"],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "customer service",
+    "email": "hello@zhaopianwzhan.cn",
+    "availableLanguage": "zh-CN"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f4e79;
+  --brand-2:#2f7fb8;
+  --brand-3:#e6f0f8;
+  --accent:#f2a13b;
+  --accent-2:#e07b28;
+  --ink:#1b2430;
+  --ink-2:#3d4b5c;
+  --muted:#6b7a8c;
+  --line:#dfe6ee;
+  --bg:#f6f9fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(27,36,48,.08);
+  --shadow-hover:0 14px 36px rgba(31,78,121,.18);
+  --max:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover{text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+.wrap{width:min(100% - 2.5rem,var(--max));margin-inline:auto;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99;}
+.skip:focus{left:.5rem;top:.5rem;}
+
+/* Header */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.22rem;color:var(--brand);letter-spacing:.5px;flex:none;}
+.logo .mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--brand-2));display:grid;place-items:center;color:#fff;font-size:.95rem;box-shadow:0 4px 12px rgba(31,78,121,.32);}
+.logo small{display:block;font-size:.62rem;color:var(--muted);font-weight:500;letter-spacing:1.5px;}
+.nav{margin-left:auto;display:flex;align-items:center;gap:.35rem;}
+.nav a{color:var(--ink-2);font-size:.94rem;padding:.45rem .7rem;border-radius:8px;transition:background .2s,color .2s;white-space:nowrap;}
+.nav a:hover{background:var(--brand-3);color:var(--brand);text-decoration:none;}
+.nav a.active{color:var(--brand);background:var(--brand-3);font-weight:600;}
+.menu-btn{display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;border-radius:9px;padding:.5rem .8rem;font-size:.95rem;cursor:pointer;}
+.menu-btn:hover{background:var(--brand-2);}
+
+/* Hero */
+.hero{position:relative;background:linear-gradient(150deg,#12324f 0%,#1f4e79 45%,#2f7fb8 100%);color:#fff;padding:4.5rem 0 5rem;overflow:hidden;}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 85% 15%,rgba(242,161,59,.28),transparent 45%),radial-gradient(circle at 10% 90%,rgba(255,255,255,.12),transparent 40%);pointer-events:none;}
+.hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;}
+.hero h1{font-size:clamp(1.7rem,4.1vw,2.7rem);line-height:1.28;margin:0 0 1rem;letter-spacing:.5px;}
+.hero p{color:#dce9f5;font-size:1.02rem;margin:0 0 1.6rem;max-width:36em;}
+.hero .tagline{display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);padding:.32rem .85rem;border-radius:99px;font-size:.82rem;letter-spacing:1px;margin-bottom:1.1rem;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;}
+.btn{display:inline-flex;align-items:center;gap:.45rem;padding:.72rem 1.35rem;border-radius:10px;font-weight:600;font-size:.96rem;cursor:pointer;border:0;transition:transform .18s,box-shadow .18s,background .2s;}
+.btn-primary{background:var(--accent);color:#3a2405;box-shadow:0 8px 20px rgba(242,161,59,.35);}
+.btn-primary:hover{background:#ffb254;transform:translateY(-2px);text-decoration:none;}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.45);}
+.btn-ghost:hover{background:rgba(255,255,255,.22);transform:translateY(-2px);text-decoration:none;}
+.hero-visual{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;}
+.hero-visual figure{margin:0;border-radius:12px;overflow:hidden;box-shadow:0 12px 30px rgba(0,0,0,.28);}
+.hero-visual figure:nth-child(1){grid-row:span 2;}
+.hero-visual img{aspect-ratio:3/4;object-fit:cover;width:100%;}
+.hero-visual figure:nth-child(2) img,.hero-visual figure:nth-child(3) img{aspect-ratio:4/3;}
+.hero-stats{display:flex;gap:2rem;flex-wrap:wrap;margin-top:2rem;}
+.hero-stats div{min-width:96px;}
+.hero-stats b{display:block;font-size:1.45rem;color:#ffd58a;line-height:1.2;}
+.hero-stats span{font-size:.82rem;color:#c9dcec;}
+
+/* Sections */
+section{padding:3.6rem 0;}
+.sec-head{max-width:760px;margin-bottom:2rem;}
+.sec-head .eyebrow{color:var(--brand-2);font-weight:700;font-size:.82rem;letter-spacing:2px;text-transform:uppercase;}
+.sec-head h2{font-size:clamp(1.35rem,2.8vw,1.95rem);margin:.35rem 0 .7rem;line-height:1.35;}
+.sec-head p{color:var(--muted);margin:0;font-size:.97rem;}
+
+/* Category cards */
+.cats{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1.1rem;}
+.cat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.25rem;transition:transform .22s,box-shadow .22s,border-color .22s;}
+.cat:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#b9d4e9;}
+.cat .ico{width:42px;height:42px;border-radius:11px;background:var(--brand-3);color:var(--brand);display:grid;place-items:center;font-size:1.1rem;font-weight:700;margin-bottom:.75rem;}
+.cat h3{font-size:1.02rem;margin:0 0 .4rem;}
+.cat p{margin:0;font-size:.88rem;color:var(--muted);}
+
+/* Filter + gallery */
+.toolbar{display:flex;flex-wrap:wrap;gap:.9rem;align-items:center;justify-content:space-between;margin-bottom:1.6rem;}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;}
+.chip{border:1px solid var(--line);background:#fff;color:var(--ink-2);padding:.42rem 1rem;border-radius:99px;font-size:.88rem;cursor:pointer;transition:all .2s;}
+.chip:hover{border-color:var(--brand-2);color:var(--brand);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600;}
+.search-box{display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:99px;padding:.35rem .5rem .35rem .95rem;min-width:220px;flex:0 1 280px;}
+.search-box input{border:0;outline:none;font-size:.9rem;flex:1;min-width:0;background:transparent;color:var(--ink);}
+.search-box button{border:0;background:var(--brand);color:#fff;border-radius:99px;padding:.4rem .9rem;font-size:.85rem;cursor:pointer;}
+.search-box button:hover{background:var(--brand-2);}
+.search-tip{font-size:.82rem;color:var(--accent-2);margin:-.8rem 0 1.2rem;display:none;}
+.search-tip.show{display:block;}
+
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1.2rem;}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s;position:relative;}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);}
+.card .thumb{position:relative;overflow:hidden;background:#e9f0f6;}
+.card .thumb img{aspect-ratio:4/3;object-fit:cover;width:100%;transition:transform .5s;}
+.card:hover .thumb img{transform:scale(1.06);}
+.card .badge{position:absolute;top:.65rem;left:.65rem;background:rgba(18,50,79,.82);color:#fff;font-size:.72rem;padding:.2rem .6rem;border-radius:99px;letter-spacing:.5px;}
+.card .body{padding:.95rem 1rem 1.05rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+.card h3{font-size:.99rem;margin:0;line-height:1.45;}
+.card .meta{font-size:.8rem;color:var(--muted);display:flex;gap:.7rem;flex-wrap:wrap;}
+.card .desc{font-size:.86rem;color:var(--ink-2);margin:0;flex:1;}
+.card .acts{display:flex;align-items:center;gap:.5rem;margin-top:.2rem;flex-wrap:wrap;}
+.act{border:1px solid var(--line);background:#fff;border-radius:8px;padding:.3rem .6rem;font-size:.8rem;color:var(--ink-2);cursor:pointer;display:inline-flex;align-items:center;gap:.3rem;transition:all .18s;}
+.act:hover{border-color:var(--brand-2);color:var(--brand);background:var(--brand-3);}
+.act.liked{background:#fdeceb;border-color:#f4b1ac;color:#c0392b;font-weight:600;}
+.act.saved{background:#eef7ef;border-color:#a8d5b3;color:#1e7a44;font-weight:600;}
+.empty-note{grid-column:1/-1;text-align:center;padding:2.5rem 1rem;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:var(--radius);}
+
+/* Steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:1.1rem;counter-reset:s;}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;position:relative;}
+.step::before{counter-increment:s;content:counter(s);position:absolute;top:-14px;left:1.3rem;width:32px;height:32px;border-radius:50%;background:var(--brand);color:#fff;display:grid;place-items:center;font-weight:700;font-size:.9rem;box-shadow:0 4px 12px rgba(31,78,121,.3);}
+.step h3{font-size:1rem;margin:.7rem 0 .4rem;}
+.step p{font-size:.88rem;color:var(--muted);margin:0;}
+
+/* Article split */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center;}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);}
+.split h2{font-size:clamp(1.3rem,2.6vw,1.85rem);margin:.4rem 0 .9rem;line-height:1.35;}
+.split p{color:var(--ink-2);font-size:.96rem;}
+.ticks{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.55rem;}
+.ticks li{position:relative;padding-left:1.75rem;font-size:.93rem;color:var(--ink-2);}
+.ticks li::before{content:"✓";position:absolute;left:0;top:0;width:1.2rem;height:1.2rem;border-radius:50%;background:var(--brand-3);color:var(--brand);font-size:.75rem;display:grid;place-items:center;font-weight:700;}
+
+/* FAQ */
+.faq{display:grid;gap:.75rem;max-width:860px;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+.faq-q{width:100%;text-align:left;background:none;border:0;padding:1rem 1.15rem;font-size:.98rem;font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;}
+.faq-q:hover{background:var(--brand-3);}
+.faq-q .plus{color:var(--brand-2);font-size:1.2rem;transition:transform .25s;flex:none;}
+.faq-item.open .plus{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.15rem;}
+.faq-item.open .faq-a{max-height:420px;padding-bottom:1rem;}
+.faq-a p{margin:0;font-size:.9rem;color:var(--muted);}
+
+/* Newsletter / CTA */
+.cta{background:linear-gradient(135deg,#12324f,#2f7fb8);color:#fff;border-radius:20px;padding:2.6rem 2rem;text-align:center;box-shadow:var(--shadow);}
+.cta h2{margin:0 0 .7rem;font-size:clamp(1.3rem,2.7vw,1.8rem);}
+.cta p{color:#d6e6f3;margin:0 auto 1.5rem;max-width:46em;font-size:.95rem;}
+.cta form{display:flex;gap:.6rem;justify-content:center;flex-wrap:wrap;}
+.cta input{border:1px solid rgba(255,255,255,.5);background:rgba(255,255,255,.14);color:#fff;border-radius:10px;padding:.7rem 1rem;min-width:240px;font-size:.92rem;outline:none;}
+.cta input::placeholder{color:#cfe1ee;}
+.cta input:focus{border-color:#ffd58a;}
+.cta .note{font-size:.8rem;color:#bcd4e6;margin-top:.9rem;}
+
+/* Footer */
+.site-footer{background:#132c43;color:#c6d8e7;padding:3rem 0 1.6rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;}
+.site-footer h3{color:#fff;font-size:.98rem;margin:0 0 .9rem;}
+.site-footer p,.site-footer li{font-size:.86rem;color:#a9c1d4;line-height:1.85;}
+.site-footer ul{list-style:none;padding:0;margin:0;}
+.site-footer a{color:#c6d8e7;}
+.site-footer a:hover{color:#ffd58a;}
+.copy{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8fa9bd;}
+
+/* Back to top + toast */
+.to-top{position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:0 8px 22px rgba(31,78,121,.35);opacity:0;visibility:hidden;transform:translateY(10px);transition:all .25s;z-index:60;}
+.to-top.show{opacity:1;visibility:visible;transform:none;}
+.to-top:hover{background:var(--brand-2);}
+.toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:#1b2430;color:#fff;padding:.7rem 1.2rem;border-radius:10px;font-size:.88rem;opacity:0;pointer-events:none;transition:all .28s;z-index:70;box-shadow:0 10px 26px rgba(0,0,0,.25);}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;}
+  .hero-visual{max-width:520px;}
+  .split{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav{position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;align-items:stretch;padding:.5rem 1.25rem 1rem;border-bottom:1px solid var(--line);box-shadow:var(--shadow);display:none;}
+  .nav.open{display:flex;}
+  .nav a{padding:.7rem .5rem;border-bottom:1px solid var(--line);border-radius:0;}
+  .menu-btn{display:block;}
+  .hero{padding:3rem 0 3.5rem;}
+  .hero-stats{gap:1.4rem;}
+  .gallery{grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:1rem;}
+  .cta{padding:2rem 1.1rem;}
+  .footer-grid{grid-template-columns:1fr;}
+  section{padding:2.6rem 0;}
+}
+@media (max-width:480px){
+  .hero-visual{grid-template-columns:1fr 1fr;max-width:100%;}
+  .search-box{flex:1 1 100%;}
+  .toolbar{gap:.8rem;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="照片网站 首页">
+      <span class="mark" aria-hidden="true">影</span>
+      <span>照片网站<small>PHOTO STATION</small></span>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#categories" class="active">图片分类</a>
+      <a href="#gallery">精选图库</a>
+      <a href="#guide">使用指南</a>
+      <a href="#insight">摄影观察</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">联系我们</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="tagline">照片网站 · 免费图片素材与摄影作品分享</span>
+        <h1>照片网站：在真实光影里，找到属于你的高清图片素材</h1>
+        <p>照片网站汇聚风景、人像、城市、美食与建筑等题材的高质量摄影作品，所有图片素材均标注拍摄信息与授权范围，支持在线检索、收藏与高清原图下载，帮助设计、运营与内容创作者高效完成视觉表达。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#gallery">浏览精选图库</a>
+          <a class="btn btn-ghost" href="#guide">了解授权与下载</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>86,400+</b><span>在库图片素材</span></div>
+          <div><b>12,700+</b><span>签约摄影师</span></div>
+          <div><b>4.9 / 5</b><span>用户综合评分</span></div>
+          <div><b>30 天</b><span>新品图更新周期</span></div>
+        </div>
+      </div>
+      <div class="hero-visual" aria-label="照片网站精选作品示例">
+        <figure><img src="https://picsum.photos/seed/photoweb-a/600/800" alt="照片网站精选的清晨海岸风光高清摄影作品" loading="lazy" width="600" height="800"></figure>
+        <figure><img src="https://picsum.photos/seed/photoweb-b/600/450" alt="照片网站收录的城市夜景建筑摄影图片素材" loading="lazy" width="600" height="450"></figure>
+        <figure><img src="https://picsum.photos/seed/photoweb-c/600/450" alt="照片网站展示的人像自然光摄影作品" loading="lazy" width="600" height="450"></figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="categories">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Categories</span>
+        <h2>按主题进入照片网站的图片分类</h2>
+        <p>每一类图片素材都经过摄影师的原始拍摄与二次审校，画面清晰、色彩自然。你可以先按主题锁定范围，再用关键词进一步缩小到具体场景。</p>
+      </div>
+      <div class="cats">
+        <article class="cat">
+          <div class="ico" aria-hidden="true">山</div>
+          <h3>自然风光</h3>
+          <p>山脉、湖泊、草原与四季更替，适合旅行专题、户外品牌与节气内容配图。</p>
+        </article>
+        <article class="cat">
+          <div class="ico" aria-hidden="true">人</div>
+          <h3>人物肖像</h3>
+          <p>自然光人像、职业形象与生活抓拍，保留真实皮肤质感与情绪细节。</p>
+        </article>
+        <article class="cat">
+          <div class="ico" aria-hidden="true">城</div>
+          <h3>城市建筑</h3>
+          <p>天际线、街巷、桥梁与室内空间，展现城市生活的层次与节奏感。</p>
+        </article>
+        <article class="cat">
+          <div class="ico" aria-hidden="true">食</div>
+          <h3>美食静物</h3>
+          <p>餐桌摆拍与食材特写，光线柔和、构图克制，便于商业与社媒二次排版。</p>
+        </article>
+        <article class="cat">
+          <div class="ico" aria-hidden="true">动</div>
+          <h3>动物生态</h3>
+          <p>野生动物与宠物影像，记录瞬间动作，适合环保议题与科普内容。</p>
+        </article>
+        <article class="cat">
+          <div class="ico" aria-hidden="true">艺</div>
+          <h3>创意概念</h3>
+          <p>光影实验、抽象材质与观念摄影，为品牌视觉提供更具想象力的素材。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Gallery</span>
+        <h2>照片网站精选图库：实时筛选与互动</h2>
+        <p>点击分类标签按主题筛选，或在搜索框输入关键词过滤图片素材。喜欢某张作品可以点赞收藏，复制链接分享给同事。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" role="group" aria-label="按主题筛选图片">
+          <button class="chip active" data-filter="all">全部</button>
+          <button class="chip" data-filter="风光">自然风光</button>
+          <button class="chip" data-filter="人像">人物肖像</button>
+          <button class="chip" data-filter="城市">城市建筑</button>
+          <button class="chip" data-filter="美食">美食静物</button>
+          <button class="chip" data-filter="创意">创意概念</button>
+        </div>
+        <form class="search-box" id="searchForm" role="search" onsubmit="return false;">
+          <label for="searchInput" class="skip">搜索图片素材</label>
+          <input id="searchInput" type="search" placeholder="搜索：海岸 / 夜景 / 咖啡…" autocomplete="off">
+          <button type="button" id="searchBtn">筛选</button>
+        </form>
+      </div>
+      <p class="search-tip" id="searchTip" role="status" aria-live="polite"></p>
+
+      <div class="gallery" id="galleryGrid">
+        <article class="card" data-cat="风光" data-title="清晨海岸线 光影 风光摄影">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/gw1/600/450" alt="照片网站收录的清晨海岸线风光摄影图片素材" loading="lazy" width="600" height="450">
+            <span class="badge">自然风光</span>
+          </div>
+          <div class="body">
+            <h3>清晨海岸线 · 低角度光影</h3>
+            <div class="meta"><span>摄影：林舟</span><span>6000×4000</span></div>
+            <p class="desc">潮水退去后的湿润礁石反射天光，适合旅行专题、户外品牌与节气内容使用。</p>
+            <div class="acts">
+              <button class="act like" type="button" aria-pressed="false">♡ <span class="num">128</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="城市" data-title="城市夜景 天际线 建筑摄影">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/gw2/600/450" alt="照片网站展示的城市夜景天际线建筑摄影作品" loading="lazy" width="600" height="450">
+            <span class="badge">城市建筑</span>
+          </div>
+          <div class="body">
+            <h3>城市夜景天际线 · 蓝调时刻</h3>
+            <div class="meta"><span>摄影：周砚</span><span>5472×3648</span></div>
+            <p class="desc">日落后的蓝调时刻与楼宇灯光形成冷暖对比，适合商业地产与城市宣传配图。</p>
+            <div class="acts">
+              <button class="act like" type="button" aria-pressed="false">♡ <span class="num">214</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="人像" data-title="自然光人像 肖像 摄影">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/gw3/600/450" alt="照片网站收录的自然光人物肖像摄影图片素材" loading="lazy" width="600" height="450">
+            <span class="badge">人物肖像</span>
+          </div>
+          <div class="body">
+            <h3>自然光人像 · 窗边侧光</h3>
+            <div class="meta"><span>摄影：苏晚</span><span>4000×6000</span></div>
+            <p class="desc">柔和的窗边侧光保留皮肤纹理与真实情绪，适合品牌故事与人物访谈栏目。</p>
+            <div class="acts">
+              <button class="act like" type="button" aria-pressed="false">♡ <span class="num">176</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="美食" data-title="咖啡 静物 美食摄影">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/gw4/600/450" alt="照片网站展示的咖啡与烘焙美食静物摄影作品" loading="lazy" width="600" height="450">
+            <span class="badge">美食静物</span>
+          </div>
+          <div class="body">
+            <h3>咖啡手冲静物 · 木质桌面</h3>
+            <div class="meta"><span>摄影：陈末</span><span>5000×3333</span></div>
+            <p class="desc">俯拍构图干净利落，留白充足，适合饮品单页、菜单与社交媒体图文。</p>
+            <div class="acts">
+              <button class="act like" type="button" aria-pressed="false">♡ <span class="num">96</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="创意" data-title="光影实验 抽象 创意摄影">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/gw5/600/450" alt="照片网站收录的抽象光影创意概念摄影图片素材" loading="lazy" width="600" height="450">
+            <span class="badge">创意概念</span>
+          </div>
+          <div class="body">
+            <h3>抽象光影 · 材质与折射</h3>
+            <div class="meta"><span>摄影：何遇</span><span>4480×2800</span></div>
+            <p class="desc">玻璃折射与投影交错形成几何色块，适合科技、金融与设计类品牌视觉。</p>
+            <div class="acts">
+              <button class="act like" type="button" aria-pressed="false">♡ <span class="num">143</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="风光" data-title="草原 晨雾 风光摄影">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/gw6/600/450" alt="照片网站精选的草原晨雾风光摄影图片素材" loading="lazy" width="600" height="450">
+            <span class="badge">自然风光</span>
+          </div>
+          <div class="body">
+            <h3>草原晨雾 · 广角层次</h3>
+            <div class="meta"><span>摄影：林舟</span><span>6000×4000</span></div>
+            <p class="desc">由近及远的雾气与坡地形成纵深，适合户外探险、旅游线路与短视频封面。</p>
+            <div class="acts">
+              <button class="act like" type="button" aria-pressed="false">♡ <span class="num">118</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="城市" data-title="老城区 街巷 人文摄影">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/gw7/600/450" alt="照片网站收录的老城街巷人文城市摄影图片素材" loading="lazy" width="600" height="450">
+            <span class="badge">城市建筑</span>
+          </div>
+          <div class="body">
+            <h3>老城街巷 · 午后斜阳</h3>
+            <div class="meta"><span>摄影：周砚</span><span>4800×3200</span></div>
+            <p class="desc">斑驳墙面与生活气息并存，适合城市更新、文旅与非虚构写作配图。</p>
+            <div class="acts">
+              <button class="act like" type="button" aria-pressed="false">♡ <span class="num">87</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="人像" data-title="职业形象 肖像 摄影">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/gw8/600/450" alt="照片网站展示的职业形象人物肖像摄影作品" loading="lazy" width="600" height="450">
+            <span class="badge">人物肖像</span>
+          </div>
+          <div class="body">
+            <h3>职业形象 · 简洁纯色背景</h3>
+            <div class="meta"><span>摄影：苏晚</span><span>3600×5400</span></div>
+            <p class="desc">干净背景与自然表情，便于团队介绍、招聘页面与年度报告中使用。</p>
+            <div class="acts">
+              <button class="act like" type="button" aria-pressed="false">♡ <span class="num">132</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="美食" data-title="烘焙 面包 静物 摄影">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/gw9/600/450" alt="照片网站精选的烘焙面包美食静物摄影图片素材" loading="lazy" width="600" height="450">
+            <span class="badge">美食静物</span>
+          </div>
+          <div class="body">
+            <h3>烘焙面包 · 暖调侧逆光</h3>
+            <div class="meta"><span>摄影：陈末</span><span>5200×3467</span></div>
+            <p class="desc">表皮纹理清晰、色调温暖，适合烘焙品牌、早餐内容与电商详情页。</p>
+            <div class="acts">
+              <button class="act like" type="button" aria-pressed="false">♡ <span class="num">104</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="创意" data-title="几何 构成 创意摄影">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/gw10/600/450" alt="照片网站收录的几何构成创意摄影图片素材" loading="lazy" width="600" height="450">
+            <span class="badge">创意概念</span>
+          </div>
+          <div class="body">
+            <h3>几何构成 · 建筑线条切面</h3>
+            <div class="meta"><span>摄影：何遇</span><span>4600×3067</span></div>
+            <p class="desc">线条、色块与阴影组合出稳定节律，可直接作为海报与版式的视觉底图。</p>
+            <div class="acts">
+              <button class="act like" type="button" aria-pressed="false">♡ <span class="num">111</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote" style="display:none;">暂未找到匹配的图片素材，试试更换关键词或切换分类。</p>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">How it works</span>
+        <h2>在照片网站获取图片素材的四步流程</h2>
+        <p>从检索到下载，每一步都留有明确提示。无论是个人创作还是团队协作，都能快速完成素材选型与授权确认。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>关键词检索</h3>
+          <p>在照片网站顶部或图库中使用主题标签与搜索词，快速锁定场景、光线与色调接近的摄影作品。</p>
+        </article>
+        <article class="step">
+          <h3>查看拍摄信息</h3>
+          <p>打开作品可核对分辨率、拍摄者、拍摄时间与授权说明，确认是否满足发布尺寸与使用场景。</p>
+        </article>
+        <article class="step">
+          <h3>收藏与协作</h3>
+          <p>点击收藏建立个人素材夹，或复制链接发给编辑与设计同事，避免重复寻找同一张图片素材。</p>
+        </article>
+        <article class="step">
+          <h3>下载高清原图</h3>
+          <p>按用途选择网页预览图或高清原图，下载后保留授权记录，便于后续合规使用与版权追溯。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="insight" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap split">
+      <div>
+        <span class="eyebrow" style="color:var(--brand-2);font-weight:700;font-size:.82rem;letter-spacing:2px;">Insight</span>
+        <h2>为什么照片网站的图片素材更经得起放大</h2>
+        <p>平台对每一张上传照片进行源文件审核：检查原始像素是否完整、是否存在过度锐化与压缩色阶断裂，并确认画面无违规水印。通过审核的图片素材才会进入公开图库，并附带可追溯的拍摄说明。</p>
+        <p>照片网站鼓励摄影作品呈现真实光感，而不是统一套用重度滤镜。因此在风光、人像与城市题材中，你能看到自然的明暗过渡、保留的皮肤纹理与干净的暗部层次，放大到海报或大屏尺寸时依然稳定。</p>
+        <ul class="ticks">
+          <li>每张图片素材标注原始分辨率与可裁切范围</li>
+          <li>摄影作品附作者署名建议，方便规范引用</li>
+          <li>支持按主题、色调与构图关键词组合检索</li>
+          <li>长期维护授权说明，减少使用中的不确定性</li>
+        </ul>
+      </div>
+      <img src="https://picsum.photos/seed/insight-main/900/700" alt="照片网站展示的高分辨率风光摄影作品细节与自然光影层次" loading="lazy" width="900" height="700">
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>照片网站常见问题解答</h2>
+        <p>关于图片素材授权、下载方式与创作者投稿，这里整理了最常被问到的问题，点击即可展开查看。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">照片网站的图片素材可以免费使用吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>平台大部分摄影作品提供免费授权，允许在个人与商业项目中使用；少数标注为特殊授权的素材需要单独确认。每张图片素材详情页均会列出适用场景，下载前请留意说明。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">下载的高清原图和预览图有什么区别？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>预览图经过压缩，适合网页与社交媒体快速排版；高清原图保留拍摄时的完整像素与色彩信息，适合印刷、海报与大幅面展示。照片网站建议按最终输出尺寸选择文件。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何搜索到更符合需求的摄影作品？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以先在分类中确定题材，再用光线、色调、情绪或场景词进一步过滤，例如“清晨”“侧逆光”“蓝调时刻”。照片网站的筛选会实时反馈结果数量，便于快速比较。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">摄影师如何向照片网站投稿作品？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>按要求提交原始文件与基础拍摄信息，说明是否可公开授权。平台会审核清晰度、构图完整性与版权归属，通过后作品将进入图库并获得署名展示。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">使用图片素材时需要署名吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>部分作品建议保留摄影者署名，具体要求在图片素材详情中标注。按照推荐方式署名是对创作者劳动的尊重，也有助于图片素材在更多场景中被合理使用。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta">
+        <h2>订阅照片网站每周精选</h2>
+        <p>每周收到一组主题明确的图片素材推荐与拍摄思路，涵盖风光、人像、城市与创意概念，帮助你在下一次创作前快速找到方向。</p>
+        <form id="subForm">
+          <label for="subEmail" class="skip">邮箱地址</label>
+          <input id="subEmail" type="email" placeholder="输入你的邮箱地址" required>
+          <button class="btn btn-primary" type="submit">立即订阅</button>
+        </form>
+        <p class="note" id="subNote">仅发送精选内容，可随时取消订阅。</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>照片网站</h3>
+        <p>照片网站是一个专注高质量图片素材与摄影作品分享的平台，覆盖风光、人像、城市、美食与创意概念等主题，为创作者提供清晰、可追溯的视觉素材与投稿通道。</p>
+      </div>
+      <div>
+        <h3>快捷入口</h3>
+        <ul>
+          <li><a href="#categories">图片分类</a></li>
+          <li><a href="#gallery">精选图库</a></li>
+          <li><a href="#guide">使用指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>站内服务</h3>
+        <ul>
+          <li><a href="#gallery">图片素材检索</a></li>
+          <li><a href="#guide">授权说明</a></li>
+          <li><a href="#insight">摄影观察</a></li>
+          <li><a href="#contact">订阅精选</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关于我们</h3>
+        <ul>
+          <li>平台介绍与团队</li>
+          <li>摄影师签约计划</li>
+          <li>版权与合规说明</li>
+          <li>商务合作咨询</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 照片网站 · 保留所有权利</span>
+      <span>高质量图片素材下载与摄影作品分享平台</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1800);
+  }
+
+  /* 移动端导航折叠 */
+  var menuBtn = document.getElementById('menuBtn');
+  var nav = document.getElementById('mainNav');
+  menuBtn.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuBtn.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      nav.querySelectorAll('a').forEach(function(x){ x.classList.remove('active'); });
+      a.classList.add('active');
+      if(window.innerWidth <= 768){
+        nav.classList.remove('open');
+        menuBtn.setAttribute('aria-expanded','false');
+        menuBtn.textContent = '☰ 菜单';
+      }
+    });
+  });
+
+  /* 分类筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#galleryGrid .card'));
+  var emptyNote = document.getElementById('emptyNote');
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var searchTip = document.getElementById('searchTip');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var catOk = currentFilter === 'all' || card.dataset.cat === currentFilter;
+      var text = (card.dataset.title + ' ' + card.textContent).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var ok = catOk && kwOk;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    emptyNote.style.display = shown ? 'none' : 'block';
+    if(kw){
+      searchTip.textContent = '关键词“' + kw + '”共匹配到 ' + shown + ' 张图片素材。';
+      searchTip.classList.add('show');
+    } else {
+      searchTip.classList.remove('show');
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 / 收藏 / 复制 */
+  cards.forEach(function(card){
+    var like = card.querySelector('.like');
+    var likeNum = like.querySelector('.num');
+    like.addEventListener('click', function(){
+      var active = like.classList.toggle('liked');
+      like.setAttribute('aria-pressed', active ? 'true' : 'false');
+      var n = parseInt(likeNum.textContent, 10);
+      likeNum.textContent = active ? n + 1 : n - 1;
+      like.firstChild.nodeValue = active ? '♥ ' : '♡ ';
+      showToast(active ? '已点赞，感谢你的喜欢' : '已取消点赞');
+    });
+
+    var save = card.querySelector('.save');
+    save.addEventListener('click', function(){
+      var active = save.classList.toggle('saved');
+      save.setAttribute('aria-pressed', active ? 'true' : 'false');
+      save.textContent = active ? '★ 已收藏' : '☆ 收藏';
+      showToast(active ? '已加入收藏夹' : '已取消收藏');
+    });
+
+    var copy = card.querySelector('.copy');
+    copy.addEventListener('click', function(){
+      var title = card.querySelector('h3').textContent;
+      var link = location.href.split('#')[0] + '#gallery';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){
+          showToast('已复制「' + title + '」链接');
+        }, function(){
+          showToast('复制失败，请手动复制地址');
+        });
+      } else {
+        showToast('当前浏览器不支持一键复制');
+      }
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  var subNote = document.getElementById('subNote');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = document.getElementById('subEmail').value.trim();
+    if(!val || val.indexOf('@') === -1){
+      subNote.textContent = '请填写正确的邮箱地址后再订阅。';
+      return;
+    }
+    subNote.textContent = '订阅成功，下一期精选图片素材将发送至 ' + val + '。';
+    showToast('订阅成功');
+    subForm.reset();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
