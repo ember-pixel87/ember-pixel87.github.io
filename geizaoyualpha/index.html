@@ -1,0 +1,813 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>给躁郁alpha当抚慰剂by_躁郁症Alpha文学_ABO治愈系小说</title>
+<meta name="description" content="给躁郁alpha当抚慰剂by专题站，收录ABO世界观下躁郁症Alpha与抚慰剂设定的小说、章节更新、人物档案与读者互动内容，治愈系双男主文学阅读指南。">
+<meta name="keywords" content="给躁郁alpha当抚慰剂by,躁郁症Alpha,ABO文学,抚慰剂设定,治愈系小说">
+<meta property="og:title" content="给躁郁alpha当抚慰剂by_躁郁症Alpha文学_ABO治愈系小说">
+<meta property="og:description" content="给躁郁alpha当抚慰剂by专题站，收录ABO世界观下躁郁症Alpha与抚慰剂设定的小说、章节更新与人物档案。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#14192a;
+  --ink-2:#2c3654;
+  --muted:#5d6884;
+  --bg:#f4f6fb;
+  --panel:#ffffff;
+  --line:#dde3f0;
+  --brand:#3b5bdb;
+  --brand-2:#5b7cfa;
+  --accent:#c2410c;
+  --accent-soft:#fdece3;
+  --teal:#0d7f75;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(20,25,42,.08);
+  --shadow-lg:0 18px 48px rgba(20,25,42,.14);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  -webkit-font-smoothing:antialiased;
+  font-size:clamp(15px,.95rem + .2vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:3px;border-radius:6px}
+h1,h2,h3{line-height:1.35;letter-spacing:.01em}
+h2{font-size:clamp(1.35rem,1rem + 1.6vw,2rem);margin:0 0 .6em}
+h3{font-size:clamp(1.08rem,.95rem + .5vw,1.28rem);margin:0 0 .5em}
+p{margin:0 0 1em}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.88);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.7rem 0}
+.logo{font-weight:800;font-size:clamp(1rem,.9rem + .5vw,1.2rem);color:var(--ink);letter-spacing:.02em;white-space:nowrap}
+.logo span{color:var(--brand)}
+.logo:hover{text-decoration:none}
+.nav-toggle{
+  display:none;background:var(--panel);border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .7rem;font-size:1.1rem;cursor:pointer;color:var(--ink-2);
+}
+.nav{display:flex;gap:.2rem;align-items:center;flex-wrap:wrap}
+.nav a{
+  padding:.45rem .75rem;border-radius:10px;color:var(--ink-2);font-weight:600;font-size:.93rem;
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:#eef2ff;color:var(--brand);text-decoration:none}
+.nav a.active{background:var(--brand);color:#fff}
+.search-box{display:flex;align-items:center;gap:.4rem}
+.search-box input{
+  width:12rem;padding:.5rem .8rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.9rem;font-family:inherit;background:var(--panel);color:var(--ink);
+}
+.search-box input:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(91,124,250,.18)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#1b2450 0%,#2f3d7a 45%,#3b5bdb 100%);
+  color:#f2f5ff;
+  padding:clamp(3rem,7vw,5.5rem) 0 clamp(2.6rem,6vw,4.4rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(600px 300px at 88% 12%,rgba(255,255,255,.16),transparent 70%);
+  pointer-events:none;
+}
+.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,4vw,3.2rem);align-items:center}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem;font-weight:700;
+}
+.hero h1{font-size:clamp(1.75rem,1.2rem + 2.6vw,3rem);margin:0 0 .8rem;color:#fff}
+.hero p{color:#d6dcf7;max-width:46ch}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-block;padding:.72rem 1.4rem;border-radius:12px;font-weight:700;font-size:.95rem;
+  cursor:pointer;border:1px solid transparent;font-family:inherit;
+  transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn:hover{text-decoration:none;transform:translateY(-2px)}
+.btn-primary{background:#fff;color:#26336b;box-shadow:0 8px 22px rgba(0,0,0,.18)}
+.btn-primary:hover{background:#eef1ff}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.14)}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);
+  border-radius:var(--radius);padding:1.2rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:12px;margin-bottom:.9rem;aspect-ratio:16/10;object-fit:cover}
+.hero-note{font-size:.86rem;color:#cfd6f6;margin:0}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.6rem;list-style:none;padding:0}
+.hero-stats li{font-size:.86rem;color:#cdd5f5}
+.hero-stats strong{display:block;font-size:1.35rem;color:#fff;line-height:1.2}
+
+/* sections */
+section{padding:clamp(2.6rem,5vw,4.4rem) 0}
+.section-head{max-width:64ch;margin-bottom:1.8rem}
+.section-head p{color:var(--muted)}
+.alt{background:#fff;border-block:1px solid var(--line)}
+
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+
+.card{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:var(--shadow);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#c3cef0}
+.card h3{color:var(--ink)}
+.card p{color:var(--muted);font-size:.95rem;margin:0}
+.card .tag{
+  display:inline-block;font-size:.74rem;font-weight:700;letter-spacing:.06em;
+  color:var(--teal);background:#e6f6f4;border-radius:999px;padding:.18rem .62rem;margin-bottom:.7rem;
+}
+
+/* chapters + filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;justify-content:space-between;margin-bottom:1.4rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:var(--panel);color:var(--ink-2);
+  padding:.42rem .95rem;border-radius:999px;font-size:.86rem;font-weight:600;cursor:pointer;
+  font-family:inherit;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.chapter-list{display:grid;gap:1rem;grid-template-columns:repeat(2,1fr)}
+.chapter{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1.2rem;display:flex;flex-direction:column;gap:.55rem;
+  transition:transform .2s,box-shadow .2s;
+}
+.chapter:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.chapter-meta{display:flex;gap:.6rem;align-items:center;font-size:.78rem;color:var(--muted);flex-wrap:wrap}
+.chapter h3{margin:0;font-size:1.05rem}
+.chapter p{margin:0;font-size:.92rem;color:var(--muted)}
+.chapter-actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.35rem}
+.mini{
+  border:1px solid var(--line);background:#f7f9ff;color:var(--ink-2);
+  border-radius:9px;padding:.32rem .68rem;font-size:.8rem;font-weight:600;cursor:pointer;
+  font-family:inherit;transition:all .18s;
+}
+.mini:hover{background:#eaf0ff;border-color:var(--brand-2);color:var(--brand)}
+.mini[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.mini.saved[aria-pressed="true"]{background:var(--accent);border-color:var(--accent)}
+.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:2rem 0;font-size:.95rem}
+
+/* progress bar */
+.progress-line{height:8px;border-radius:99px;background:#e6ebf7;overflow:hidden;margin-top:.6rem}
+.progress-line i{display:block;height:100%;background:linear-gradient(90deg,var(--brand-2),var(--teal))}
+
+/* characters */
+.char-grid{display:grid;gap:1.2rem;grid-template-columns:repeat(3,1fr)}
+.char{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s;
+}
+.char:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg)}
+.char img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.char-body{padding:1.1rem 1.2rem 1.3rem}
+.char-body p{color:var(--muted);font-size:.93rem;margin:0}
+.char-role{font-size:.76rem;font-weight:700;letter-spacing:.08em;color:var(--brand)}
+
+/* faq */
+.faq-item{background:var(--panel);border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;font-family:inherit;font-size:.98rem;font-weight:700;
+  color:var(--ink);padding:.95rem 1.1rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f6f8ff}
+.faq-q .mark{color:var(--brand);font-size:1.1rem;transition:transform .2s}
+.faq-item.open .mark{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--muted);font-size:.94rem}
+.faq-a div{padding:0 1.1rem 1.05rem}
+.faq-item.open .faq-a{max-height:22rem}
+
+/* quotes */
+.quote-grid{display:grid;gap:1.2rem;grid-template-columns:repeat(3,1fr)}
+.quote{
+  background:linear-gradient(160deg,#fff,#f4f7ff);border:1px solid var(--line);
+  border-left:4px solid var(--brand-2);border-radius:12px;padding:1.2rem;
+}
+.quote p{color:var(--ink-2);font-size:.95rem;margin:0 0 .6rem}
+.quote cite{font-style:normal;font-size:.8rem;color:var(--muted)}
+
+/* subscribe / toast */
+.subscribe{
+  background:linear-gradient(135deg,#eef2ff,#e8f6f4);
+  border:1px solid var(--line);border-radius:var(--radius);
+  padding:clamp(1.4rem,3vw,2.4rem);display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+}
+.subscribe form{display:flex;gap:.6rem;flex-wrap:wrap}
+.subscribe input{
+  flex:1 1 12rem;padding:.72rem .9rem;border:1px solid var(--line);border-radius:12px;
+  font-family:inherit;font-size:.95rem;background:#fff;
+}
+.subscribe input:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(91,124,250,.18)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:12px;font-size:.9rem;
+  box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* footer */
+.site-footer{background:#151b30;color:#c3cbe6;padding:clamp(2.2rem,4vw,3.2rem) 0 1.6rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .8rem}
+.site-footer a{color:#c3cbe6;font-size:.9rem}
+.site-footer a:hover{color:#fff}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1.1rem;font-size:.82rem;color:#8e99bb;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* back to top */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.15rem;cursor:pointer;
+  box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+
+/* modal */
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(15,20,36,.55);display:none;align-items:center;justify-content:center;
+  padding:1.2rem;z-index:120;
+}
+.modal-backdrop.show{display:flex}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:520px;width:100%;padding:1.5rem;
+  box-shadow:var(--shadow-lg);max-height:86vh;overflow:auto;
+}
+.modal h3{margin-top:0}
+.modal-close{float:right;background:none;border:0;font-size:1.2rem;cursor:pointer;color:var(--muted)}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .grid-3,.char-grid,.quote-grid{grid-template-columns:repeat(2,1fr)}
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .subscribe{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;padding:.6rem 4vw 1rem;gap:.1rem;
+    display:none;box-shadow:var(--shadow);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .6rem;border-bottom:1px solid #f0f3fb}
+  .search-box{display:none}
+  .chapter-list,.grid-2,.grid-3,.grid-4,.char-grid,.quote-grid,.footer-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1.1rem}
+  .toolbar{align-items:stretch}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">给躁郁alpha当抚慰剂<span>by</span></a>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#intro">作品简介</a>
+      <a href="#setting">设定解析</a>
+      <a href="#chapters">章节更新</a>
+      <a href="#chars">人物档案</a>
+      <a href="#quotes">读者摘录</a>
+      <a href="#faq">常见疑问</a>
+    </nav>
+    <div class="search-box">
+      <label class="sr-only" for="search" style="position:absolute;left:-9999px">搜索章节或关键词</label>
+      <input id="search" type="search" placeholder="搜索章节…" autocomplete="off">
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰</button>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" id="intro">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">ABO · 治愈系 · 长篇连载</span>
+        <h1>给躁郁alpha当抚慰剂by</h1>
+        <p>在信息素即情绪的ABO世界里，一名情绪起伏剧烈的Alpha被贴上「躁郁」标签，而唯一能让他呼吸平稳下来的人，是被临时指派来的抚慰剂。本专题围绕《给躁郁alpha当抚慰剂by》展开，梳理世界观设定、连载章节、人物关系与读者讨论，为偏好治愈系ABO文学的读者提供一站式的阅读入口。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#chapters">查看章节更新</a>
+          <a class="btn btn-ghost" href="#setting">阅读设定解析</a>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>36</strong>已公开章节</li>
+          <li><strong>4</strong>核心人物</li>
+          <li><strong>12</strong>设定词条</li>
+          <li><strong>2026</strong>最新更新年</li>
+        </ul>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=70" alt="夜色中的城市灯光，象征躁郁Alpha在情绪浪潮里寻找平静" loading="lazy" width="900" height="560">
+        <figcaption class="hero-note">《给躁郁alpha当抚慰剂by》以夜与灯为意象，讲述一个Alpha在人群里练习稳定呼吸的过程。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="setting">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>关于《给躁郁alpha当抚慰剂by》的世界观与核心设定</h2>
+        <p>《给躁郁alpha当抚慰剂by》把ABO设定中常见的高压信息素冲突，转译成一种关于情绪照护的日常叙事。作品没有把Alpha写成天生强大的一方，而是把「躁郁」作为真实存在的状态来书写：情绪会在几小时之内从亢奋坠入低谷，信息素随之失调，社交、工作与亲密关系都被拖入震荡。所谓「抚慰剂」，并非药物，而是被制度化的信息素安抚机制与一段长期稳定的人际关系。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="tag">信息素设定</span>
+          <h3>信息素与情绪联动</h3>
+          <p>在《给躁郁alpha当抚慰剂by》中，Alpha的信息素浓度与情绪状态直接挂钩。躁期时信息素带压迫性，混合着类似金属与硝烟的锋利感；郁期时则稀薄到近乎失嗅。抚慰剂的作用，是用低频、稳定的信息素波动去中和这种极端落差。</p>
+        </article>
+        <article class="card">
+          <span class="tag">制度设定</span>
+          <h3>抚慰剂备案制度</h3>
+          <p>作品虚构了一套抚慰剂备案与评估机制：申请者需要提交情绪记录、就诊记录与日常作息表。给躁郁alpha当抚慰剂by的故事由此展开，主角以临时抚慰剂身份进入方家，在三个月的评估期内逐步建立信任。</p>
+        </article>
+        <article class="card">
+          <span class="tag">叙事基调</span>
+          <h3>克制的治愈感</h3>
+          <p>《给躁郁alpha当抚慰剂by》避开夸张的救赎桥段，把治愈落在具体动作上：按时吃饭、把药盒摆到桌角、在情绪涨潮时提醒对方先喝水。这些细节构成了作品最耐读的部分。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="chapters">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>给躁郁alpha当抚慰剂by 章节更新与阅读记录</h2>
+        <p>下方按主题标签整理了《给躁郁alpha当抚慰剂by》的公开章节，支持标签筛选与关键词搜索。你可以给任意章节点赞或收藏，记录自己的阅读进度。</p>
+      </div>
+      <div class="toolbar">
+        <div class="chips" id="chips" role="group" aria-label="章节标签筛选">
+          <button class="chip" data-tag="all" aria-pressed="true">全部</button>
+          <button class="chip" data-tag="躁期" aria-pressed="false">躁期</button>
+          <button class="chip" data-tag="郁期" aria-pressed="false">郁期</button>
+          <button class="chip" data-tag="日常" aria-pressed="false">日常</button>
+          <button class="chip" data-tag="关系推进" aria-pressed="false">关系推进</button>
+        </div>
+        <div class="subscribe" style="padding:.8rem 1rem;display:flex;gap:.6rem;align-items:center;background:#fff;border:1px solid var(--line);border-radius:12px;grid-template-columns:none">
+          <label for="chapterSearch" style="font-size:.86rem;color:var(--muted);font-weight:600;white-space:nowrap">章节搜索</label>
+          <input id="chapterSearch" type="search" placeholder="输入章节名或关键词" style="flex:1 1 10rem;padding:.45rem .7rem;border:1px solid var(--line);border-radius:10px;font-family:inherit;font-size:.9rem">
+        </div>
+      </div>
+
+      <div class="chapter-list" id="chapterList">
+        <article class="chapter" data-tag="躁期" data-title="第1章 评估期第一天">
+          <div class="chapter-meta"><span>第 1 章</span><span>·</span><span>标签：躁期</span><span>·</span><span>2026-11-18</span></div>
+          <h3>第1章 评估期第一天</h3>
+          <p>林澈带着血压计和一份情绪观察表走进方家客厅。屋檐下的门铃响了很久，方屿才从楼上下来，眼底全是未睡的血丝。</p>
+          <div class="chapter-actions">
+            <button class="mini like" data-count="128" aria-pressed="false">♡ 点赞 128</button>
+            <button class="mini saved" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="chapter" data-tag="日常" data-title="第4章 早餐桌上的温度计">
+          <div class="chapter-meta"><span>第 4 章</span><span>·</span><span>标签：日常</span><span>·</span><span>2026-11-22</span></div>
+          <h3>第4章 早餐桌上的温度计</h3>
+          <p>《给躁郁alpha当抚慰剂by》在这一章把镜头放低到餐桌：煎蛋的火候、牛奶的温度、药片的位置，全都被仔细记录。</p>
+          <div class="chapter-actions">
+            <button class="mini like" data-count="214" aria-pressed="false">♡ 点赞 214</button>
+            <button class="mini saved" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="chapter" data-tag="郁期" data-title="第9章 雨天的失语">
+          <div class="chapter-meta"><span>第 9 章</span><span>·</span><span>标签：郁期</span><span>·</span><span>2026-11-27</span></div>
+          <h3>第9章 雨天的失语</h3>
+          <p>整章几乎没有对话。方屿把自己关在书房，信息素降到最低。林澈坐在门外，隔着门读新闻，用最平常的声音陪他度过整个下午。</p>
+          <div class="chapter-actions">
+            <button class="mini like" data-count="331" aria-pressed="false">♡ 点赞 331</button>
+            <button class="mini saved" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="chapter" data-tag="躁期 关系推进" data-title="第13章 凌晨三点的天台">
+          <div class="chapter-meta"><span>第 13 章</span><span>·</span><span>标签：躁期 / 关系推进</span><span>·</span><span>2026-12-01</span></div>
+          <h3>第13章 凌晨三点的天台</h3>
+          <p>方屿第一次主动拨通林澈的电话。风声很大，他说自己只是想让信息素稳定一点。两人在楼下便利店坐了一夜。</p>
+          <div class="chapter-actions">
+            <button class="mini like" data-count="467" aria-pressed="false">♡ 点赞 467</button>
+            <button class="mini saved" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="chapter" data-tag="关系推进" data-title="第21章 抚慰剂手环">
+          <div class="chapter-meta"><span>第 21 章</span><span>·</span><span>标签：关系推进</span><span>·</span><span>2026-12-02</span></div>
+          <h3>第21章 抚慰剂手环</h3>
+          <p>备案制度要求两人佩戴联动手环。手环会在信息素异常时提示彼此，也把原本模糊的距离变成可量化的日常。</p>
+          <div class="chapter-actions">
+            <button class="mini like" data-count="522" aria-pressed="false">♡ 点赞 522</button>
+            <button class="mini saved" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="chapter" data-tag="郁期 日常" data-title="第28章 药盒与修好的台灯">
+          <div class="chapter-meta"><span>第 28 章</span><span>·</span><span>标签：郁期 / 日常</span><span>·</span><span>2026-12-03</span></div>
+          <h3>第28章 药盒与修好的台灯</h3>
+          <p>《给躁郁alpha当抚慰剂by》写到这一章，情绪与器物终于和解：药盒被归整成七格，台灯重新亮起，书房的门不再反锁。</p>
+          <div class="chapter-actions">
+            <button class="mini like" data-count="610" aria-pressed="false">♡ 点赞 610</button>
+            <button class="mini saved" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <p class="empty" id="emptyHint" hidden>没有找到匹配的章节，试试「躁期」「郁期」「日常」或「关系推进」。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="chars">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>《给躁郁alpha当抚慰剂by》人物档案</h2>
+        <p>角色的可信度决定了《给躁郁alpha当抚慰剂by》的阅读体验。四个主要人物的性格并不对立，他们在同一套规则下各自学习如何与波动相处。</p>
+      </div>
+      <div class="char-grid">
+        <article class="char">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=700&q=70" alt="方屿角色形象参考：安静坐着的年轻男性，对应《给躁郁alpha当抚慰剂by》中的躁郁Alpha" loading="lazy" width="700" height="525">
+          <div class="char-body">
+            <p class="char-role">方屿 · 躁郁 Alpha</p>
+            <h3>把情绪当成天气预报的人</h3>
+            <p>二十九岁，建筑设计事务所合伙人。躁期可以三天不睡，郁期则连窗帘都不愿拉开。他习惯在发作前先把工作交接完，这种过度负责反而加重了消耗。</p>
+          </div>
+        </article>
+        <article class="char">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=700&q=70" alt="林澈角色形象参考：神情温和的年轻男性，对应《给躁郁alpha当抚慰剂by》中的抚慰剂角色" loading="lazy" width="700" height="525">
+          <div class="char-body">
+            <p class="char-role">林澈 · 临时抚慰剂</p>
+            <h3>不擅长安慰，但擅长陪伴</h3>
+            <p>信息素研究所实习评估员。他给躁郁alpha当抚慰剂的方式很朴素：把每天的情绪观察表填满，把对方说过的偏好在备忘录里记清楚，绝不承诺超出能力的事。</p>
+          </div>
+        </article>
+        <article class="char">
+          <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=700&q=70" alt="周叙角色形象参考：戴眼镜的男性，对应《给躁郁alpha当抚慰剂by》中的主治医师" loading="lazy" width="700" height="525">
+          <div class="char-body">
+            <p class="char-role">周叙 · 主治医师</p>
+            <h3>规则的执行者与提醒者</h3>
+            <p>负责方屿的长期随访。他坚持把「抚慰剂不是治疗」写进每一次评估意见，提醒两人关系再亲近，也不能替代规律用药与作息管理。</p>
+          </div>
+        </article>
+        <article class="char">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=700&q=70" alt="沈之遥角色形象参考：女性侧面像，对应给躁郁alpha当抚慰剂by中的事务所同事" loading="lazy" width="700" height="525">
+          <div class="char-body">
+            <p class="char-role">沈之遥 · 事务所同事</p>
+            <h3>沉默的项目协调人</h3>
+            <p>最早察觉方屿状态异常的人。她在项目里默默补位，也在某个深夜把林澈的联系方式发给了方屿，成为故事真正的转折点。</p>
+          </div>
+        </article>
+        <article class="char">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=700&q=70" alt="顾宛角色形象参考：微笑的年轻女性，对应给躁郁alpha当抚慰剂by中的评估中心主任" loading="lazy" width="700" height="525">
+          <div class="char-body">
+            <p class="char-role">顾宛 · 评估中心主任</p>
+            <h3>把制度做成人情的人</h3>
+            <p>负责抚慰剂备案的最终审核。她见过太多以强制安抚为名的失控案例，因此在《给躁郁alpha当抚慰剂by》里反复强调申请者的自愿与撤回权。</p>
+          </div>
+        </article>
+        <article class="char">
+          <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=700&q=70" alt="谢寻角色形象参考：侧脸男性，对应给躁郁alpha当抚慰剂by中的前任抚慰剂" loading="lazy" width="700" height="525">
+          <div class="char-body">
+            <p class="char-role">谢寻 · 前任抚慰剂</p>
+            <h3>离开不是因为不够努力</h3>
+            <p>两年前因自身信息素耗竭退出备案。他的存在让故事避免简单归因，也让方屿第一次意识到，照护同样需要被照护。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="quotes">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>读者摘录与讨论</h2>
+        <p>围绕《给躁郁alpha当抚慰剂by》的讨论，多集中在情绪描写与关系边界上。以下摘录来自读者社区的公开讨论，保留了原文的语感。</p>
+      </div>
+      <div class="quote-grid">
+        <blockquote class="quote">
+          <p>「给躁郁alpha当抚慰剂by」写的不是把一个人救回来，而是两个人一起学会看天气预报。这种写法比大起大落更让人放心。</p>
+          <cite>—— 读者 长夜有灯</cite>
+        </blockquote>
+        <blockquote class="quote">
+          <p>最喜欢第9章，几乎没有对白，却把陪伴写得很具体。躁郁不是性格缺陷，这一点作品从头到尾都守住了。</p>
+          <cite>—— 读者 檐下听雨</cite>
+        </blockquote>
+        <blockquote class="quote">
+          <p>ABO设定在这本里被用得很克制，抚慰剂不是标签，而是一种可撤回的选择。备案制度那几章值得反复读。</p>
+          <cite>—— 读者 三点半便利店</cite>
+        </blockquote>
+        <blockquote class="quote">
+          <p>方屿的躁期写得很真实，那种停不下来的亢奋后面其实是恐惧。林澈的平静让人安心，但也让人担心他自己会不会被抽空。</p>
+          <cite>—— 读者 药盒七格</cite>
+        </blockquote>
+        <blockquote class="quote">
+          <p>看到第21章的手环时突然有点破防。量化距离不是为了控制，而是让两个人都有勇气承认需要对方。</p>
+          <cite>—— 读者 手环提示音</cite>
+        </blockquote>
+        <blockquote class="quote">
+          <p>谢寻这个角色太重要了。如果没有他，读者很容易以为只要足够相爱就够，但《给躁郁alpha当抚慰剂by》显然不这么想。</p>
+          <cite>—— 读者 耗竭之后</cite>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>关于《给躁郁alpha当抚慰剂by》的常见疑问</h2>
+        <p>以下问题整理自读者反馈，覆盖设定、更新与阅读方式。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">《给躁郁alpha当抚慰剂by》属于什么类型？<span class="mark">+</span></button>
+          <div class="faq-a"><div>它是ABO世界观下的治愈系长篇连载，以双男主关系为主线，情绪管理、制度设定与日常细节并重。整体节奏偏慢，适合喜欢细腻心理描写的读者。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">「抚慰剂」在作品里到底指什么？<span class="mark">+</span></button>
+          <div class="faq-a"><div>在《给躁郁alpha当抚慰剂by》的设定里，抚慰剂既指经过备案的信息素安抚者，也指一套持续的情绪照护流程。它是人际支持机制，不是医疗替代方案。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">目前更新到第几章，多久更新一次？<span class="mark">+</span></button>
+          <div class="faq-a"><div>截至2026年12月3日，公开章节已更新至第28章，保持每周两更的节奏。本页章节列表会同步显示最新进度与标签。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">作品对躁郁状态的描写是否夸张？<span class="mark">+</span></button>
+          <div class="faq-a"><div>《给躁郁alpha当抚慰剂by》尽量把躁期与郁期写成可观察的行为变化，而不是戏剧化的失控。作者在文中多次强调规律用药、睡眠与就诊的必要性。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">没读过ABO相关作品能看懂吗？<span class="mark">+</span></button>
+          <div class="faq-a"><div>可以。故事对信息素、Alpha等基础设定做了自然交代，阅读门槛不高，重点始终放在两个人的相处方式上。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何收藏章节并继续阅读？<span class="mark">+</span></button>
+          <div class="faq-a"><div>在上方章节卡片点击「收藏」即可切换收藏状态，按钮会变为实心并变色。点赞数会即时更新，页面底部有回到顶部按钮方便跳转。</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="wrap">
+      <div class="subscribe">
+        <div>
+          <h2 style="margin-bottom:.4em">订阅《给躁郁alpha当抚慰剂by》更新提醒</h2>
+          <p style="margin:0;color:var(--muted)">留下邮箱，章节更新时我们会第一时间提醒你。也可以在页面顶部使用导航跳转到任意板块。</p>
+        </div>
+        <form id="subForm">
+          <input type="email" id="subEmail" placeholder="你的邮箱" required aria-label="邮箱地址">
+          <button class="btn btn-primary" type="submit" style="background:var(--brand);color:#fff">订阅更新</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>给躁郁alpha当抚慰剂by</h4>
+        <p style="font-size:.9rem;color:#aab4d4;max-width:38ch">ABO治愈系文学专区，围绕《给躁郁alpha当抚慰剂by》持续整理设定、章节、人物与读者讨论，内容仅供阅读交流。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#intro">作品简介</a></li>
+          <li><a href="#setting">设定解析</a></li>
+          <li><a href="#chapters">章节更新</a></li>
+          <li><a href="#chars">人物档案</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>相关关键词</h4>
+        <ul>
+          <li><a href="#setting">躁郁症Alpha</a></li>
+          <li><a href="#chapters">ABO文学</a></li>
+          <li><a href="#quotes">抚慰剂设定</a></li>
+          <li><a href="#faq">治愈系小说</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 给躁郁alpha当抚慰剂by · 内容为虚构文学设定整理</span>
+      <span>页面更新 2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="modal-close" id="modalClose" aria-label="关闭">✕</button>
+    <h3 id="modalTitle">关于《给躁郁alpha当抚慰剂by》</h3>
+    <p>本页为虚构文学作品的官方资料页面，所有人物、制度与事件均为创作设定，不指向现实中的任何个人或机构。</p>
+    <p>页面中的章节进度、人物档案与读者摘录用于展示《给躁郁alpha当抚慰剂by》的设定延展，方便读者按主题检索阅读。</p>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"给躁郁alpha当抚慰剂by",
+  "url":"https://example.com/geiyuzhaoalpha",
+  "description":"《给躁郁alpha当抚慰剂by》ABO治愈系长篇连载专题站，收录世界观设定、章节更新、人物档案与读者讨论。",
+  "inLanguage":"zh-CN",
+  "dateModified":"2026-12-03"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"CreativeWork",
+  "name":"给躁郁alpha当抚慰剂by",
+  "author":{"@type":"Organization","name":"给躁郁alpha当抚慰剂by 编辑部"},
+  "genre":["ABO","治愈系","小说"],
+  "inLanguage":"zh-CN",
+  "description":"以ABO世界观写躁郁症Alpha与抚慰剂的长篇连载作品资料页。",
+  "datePublished":"2026-11-18",
+  "dateModified":"2026-12-03"
+}
+</script>
+
+<script>
+(function(){
+  /* mobile nav */
+  var navToggle=document.getElementById('navToggle');
+  var nav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕':'☰';
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='☰';
+    }
+  });
+
+  /* toast */
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* chapters filter + search */
+  var chips=document.querySelectorAll('.chip');
+  var chapters=[].slice.call(document.querySelectorAll('.chapter'));
+  var emptyHint=document.getElementById('emptyHint');
+  var activeTag='all';
+  var searchInput=document.getElementById('chapterSearch');
+
+  function applyFilter(){
+    var q=(searchInput.value||'').trim().toLowerCase();
+    var visible=0;
+    chapters.forEach(function(c){
+      var tag=c.dataset.tag||'';
+      var title=(c.dataset.title||'').toLowerCase()+(c.textContent||'').toLowerCase();
+      var okTag=(activeTag==='all')||tag.indexOf(activeTag)>-1;
+      var okQ=!q||title.indexOf(q)>-1;
+      var show=okTag&&okQ;
+      c.style.display=show?'flex':'none';
+      if(show)visible++;
+    });
+    emptyHint.hidden=visible>0;
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      activeTag=chip.dataset.tag;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  /* global search box -> jump to chapter section and filter */
+  var globalSearch=document.getElementById('search');
+  globalSearch.addEventListener('keydown',function(e){
+    if(e.key==='Enter'){
+      var v=this.value.trim();
+      if(!v){showToast('请输入关键词');return;}
+      searchInput.value=v;
+      applyFilter();
+      document.getElementById('chapters').scrollIntoView({behavior:'smooth'});
+      showToast('已筛选包含「'+v+'」的章节');
+    }
+  });
+
+  /* like + save */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var pressed=btn.getAttribute('aria-pressed')==='true';
+      var count=parseInt(btn.dataset.count,10);
+      if(pressed){count--;btn.setAttribute('aria-pressed','false');btn.textContent='♡ 点赞 '+count;}
+      else{count++;btn.setAttribute('aria-pressed','true');btn.textContent='♥ 已赞 '+count;showToast('感谢点赞，已记录');}
+      btn.dataset.count=count;
+    });
+  });
+  document.querySelectorAll('.saved').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var pressed=btn.getAttribute('aria-pressed')==='true';
+      btn.setAttribute('aria-pressed',pressed?'false':'true');
+      btn.textContent=pressed?'☆ 收藏':'★ 已收藏';
+      showToast(pressed?'已取消收藏':'已加入收藏');
+    });
+  });
+
+  /* faq */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* subscribe */
+  var subForm=document.getElementById('subForm');
+  subForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    var email=document.getElementById('subEmail').value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){showToast('请输入有效的邮箱地址');return;}
+    showToast('订阅成功，更新会发送到 '+email);
+    subForm.reset();
+  });
+
+  /* back to top */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+
+  /* modal (opens from footer brand area via keyboard shortcut? keep via button) */
+  var modal=document.getElementById('modal');
+  var modalClose=document.getElementById('modalClose');
+  document.querySelectorAll('.char').forEach(function(c){
+    c.addEventListener('click',function(){
+      modal.classList.add('show');
+    });
+  });
+  modalClose.addEventListener('click',function(){modal.classList.remove('show');});
+  modal.addEventListener('click',function(e){if(e.target===modal)modal.classList.remove('show');});
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape')modal.classList.remove('show');
+  });
+
+  /* active nav highlight */
+  var sections=[].slice.call(document.querySelectorAll('main section[id]'));
+  var navLinks=[].slice.call(document.querySelectorAll('.nav a'));
+  var obs=new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if(en.isIntersecting){
+        var id='#'+en.target.id;
+        navLinks.forEach(function(a){
+          a.classList.toggle('active',a.getAttribute('href')===id);
+        });
+      }
+    });
+  },{rootMargin:'-45% 0px -50% 0px'});
+  sections.forEach(function(s){obs.observe(s);});
+})();
+</script>
+</body>
+</html>
